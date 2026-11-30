@@ -67,7 +67,7 @@ count.textContent = '1 / 1';
 
 또한 JavaScript에서 이미지 형식과 크기를 검사하여 10MB 이하의 JPG 또는 PNG 파일만 선택할 수 있도록 제한하였다.
 
-![상품 등록 페이지]({{ "/assets/images/item_registeration.png" | relative_url }})
+![상품 등록 페이지]({{ "/assets/images/item-registration.png" | relative_url }})
 
 ## 5. Flask 서버와 Firebase 데이터 저장
 
@@ -137,7 +137,7 @@ URL을 통해 전달된 `item_id`를 기준으로 데이터베이스에서 상�
 
 상품명 자체가 아닌 고유 ID를 이용하여 조회하므로 동일한 상품명을 가진 상품도 개별적으로 구분할 수 있다.
 
-![상품 상세 페이지]({{ "/assets/images/item_detail.png" | relative_url }})
+![상품 상세 페이지]({{ "/assets/images/item-detail.png" | relative_url }})
 
 ## 7. AJAX를 활용한 좋아요 기능
 
